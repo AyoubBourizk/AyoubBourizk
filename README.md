@@ -36,8 +36,8 @@ I ship **end-to-end systems** spanning embedded devices, networking, backends, a
 | Domaine                | Technologies & pratiques                                                                               |
 | ---------------------- | ------------------------------------------------------------------------------------------------------ |
 | **Embarqué**           | Arduino, ESP8266 / NodeMCU, capteurs (ex. HC-SR04), servos, Bluetooth, shields moteur (L293D)          |
-| **Web**                | HTML / CSS / JavaScript, intégration temps réel (visualisations, flux capteurs)                        |
-| **Logiciel & données** | **Python** (ex. MedAI, scripts & prototypage), C (structures de données), conception BDD, modélisation |
+| **Web**                | **PHP** / MySQL, HTML / CSS / JavaScript, intégration temps réel (visualisations, flux capteurs)                        |
+| **Logiciel & données** | **Python** (scripts & prototypage), C (structures de données), conception BDD, modélisation |
 | **Conception**         | UML (cas d’usage, classes, séquences, activités, états) · rigueur académique                           |
 
 ---
@@ -47,10 +47,9 @@ I ship **end-to-end systems** spanning embedded devices, networking, backends, a
 
 | Projet                                     | Description courte                                                                                                                                                                                                                                                                                                                                                                                         | Lien      |
 | ------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------- |
-| **MedAI Diagnostic**                       | Projet phare — **Python** : chaîne **vision / diagnostic assisté** (traitement d’images, logique métier, livrables orientés aide à la décision).                                                                                                                                                                                                                                                           | [Repo](#) |
-| **Fantasy Sports World Cup 2026**          | Projet phare — fantasy sports autour de la compétition                                                                                                                                                                                                                                                                                                                                                     | [Repo](#) |
-| **Salt and Pepper**                        | Plateforme de gestion hospitalière — projet phare                                                                                                                                                                                                                                                                                                                                                          | [Repo](#) |
-| **PFA — Robot mobile & radar intelligent** | **Projet de fin d’études, livré.** Système complet : robot 4 roues piloté en **Bluetooth** (Arduino Uno, motorisation L293D / shield, LEDs, logique d’arrêt), **radar ultrason** sur servo (**HC-SR04**), nœud **ESP8266** pour acquisition et **WiFi**, visualisation **temps réel** dans le navigateur (balayage 0°–180°). Chaîne bout-en-bout inspirée de la **domotique** et de l’**IoT** résidentiel. | [Repo](#) |
+| **Fantasy Sports World Cup 2026**          | Projet phare — fantasy sports autour de la compétition — **en cours de développement**                                                                                                                                                                                                                                                                                                                                                     | _Bientôt_ |
+| **Salt and Pepper** | Projet phare — **portail médical pour cabinets** : prise de rendez-vous en ligne, dossiers patients (documents, ordonnances, vaccinations), **téléconsultation vidéo**, messagerie et espace administrateur. **PHP** natif, **MySQL**, double authentification (2FA), contrôle d’accès par rôle, intégration continue **GitHub Actions**. | [Repo](https://github.com/AyoubBourizk/Salt-Pepper) |
+| **PFA — Robot mobile & radar intelligent** | **Projet de fin d’études, livré.** Système complet : robot 4 roues piloté en **Bluetooth** (Arduino Uno, motorisation L293D / shield, LEDs, logique d’arrêt), **radar ultrason** sur servo (**HC-SR04**), nœud **ESP8266** pour acquisition et **WiFi**, visualisation **temps réel** dans le navigateur (balayage 0°–180°). Chaîne bout-en-bout inspirée de la **domotique** et de l’**IoT** résidentiel. | [Drive](https://drive.google.com/drive/folders/1HD48DeS-KHBkBd8W5Hql8tyGMqtoPqsP?usp=sharing) |
 
 
 ---
@@ -63,35 +62,28 @@ I ship **end-to-end systems** spanning embedded devices, networking, backends, a
 
 ---
 
-## Langages utilisés — synthèse **par projets**
+## Langages les plus utilisés
 
+<div align="center">
 
-```
-JavaScript          ████████████████████░░░░░░░░  22 %
-HTML / CSS          █████████████████░░░░░░░░░░░  18 %
-Python              ████████████████████░░░░░░░░░░  20 %
-C                   ██████████░░░░░░░░░░░░░░░░░░░░  10 %
-C++ Arduino         ███████████████░░░░░░░░░░░░░░░  15 %
-SQL                 ███████████████░░░░░░░░░░░░░░░  15 %
-```
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=AyoubBourizk&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Langages les plus utilisés" />
 
-
+</div>
 
 <details>
-<summary><strong>Détail par type de projet </strong></summary>
+<summary><strong>Détail par type de projet</strong></summary>
 
-| Langage | Où tu l’utilises  |
-|--------|---------------------------------------------|
-| **Python** | MedAI Diagnostic (vision / diagnostic), scripts & prototypage |
+| Langage | Où je l’utilise |
+| ------- | --------------- |
+| **Python** | Scripts & prototypage |
 | **JavaScript** | Visualisation radar temps réel (PFA), logique front interactive, intégrations web |
 | **HTML / CSS** | TEACHIUM, TP HTML/CSS, interfaces emploi du temps, maquettes & UI soignées |
+| **PHP** | Salt and Pepper (portail médical : routage MVC, API, authentification, tests PHPUnit) |
 | **C** | TD Structures (listes chaînées, compétitions, notes), style académique imposé |
 | **C++ / Arduino** | Robot 4 roues (Uno), ESP8266 / NodeMCU, capteurs, servos, Bluetooth |
-| **SQL** | Gestion hospitalière (Salt and Pepper), backends avec BDD, jeux de données métier |
+| **SQL** | Portail médical (Salt and Pepper), backends avec BDD, jeux de données métier |
 
 </details>
-
-
 
 
 ---
@@ -99,7 +91,7 @@ SQL                 ███████████████░░░░░
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AyoubBourizk&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Statistiques GitHub" />
+<img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=AyoubBourizk&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="Statistiques GitHub" />
 
 <img src="https://streak-stats.demolab.com?user=AyoubBourizk&theme=tokyonight&hide_border=true" alt="GitHub streak" />
 
